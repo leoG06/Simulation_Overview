@@ -1,0 +1,10 @@
+# Ignore large/temporary TCAD artifacts and logs
+*.log
+*.log.BAK
+*.sav
+*.tdr
+init_*.plt
+bias_*.plt
+pre_*.plt
+SVisualTcl.log*
+.DS_Store
